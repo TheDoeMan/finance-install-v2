@@ -13,6 +13,9 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
 const DATA_DIR = path.join(__dirname, '..', 'data');
 const DATA_FILE = path.join(DATA_DIR, 'store.json');
+const DIST_DIR = path.join(__dirname, '..', 'dist');
+const INDEX_HTML = path.join(DIST_DIR, 'index.html');
+const HAS_FRONTEND = fs.existsSync(INDEX_HTML);
 
 function ensureDataFile() {
   if (!fs.existsSync(DATA_DIR)) {
@@ -41,6 +44,10 @@ function ensureDataFile() {
 
 ensureDataFile();
 
+app.get('/health', (req, res) => {
+  res.json({ ok: true, hasFrontend: HAS_FRONTEND });
+});
+
 app.get('/store', (req, res) => {
   try {
     const json = fs.readFileSync(DATA_FILE, 'utf8');
@@ -63,7 +70,24 @@ app.post('/store', (req, res) => {
   }
 });
 
+if (HAS_FRONTEND) {
+  app.use(express.static(DIST_DIR));
+  app.use((req, res, next) => {
+    if (req.method !== 'GET') return next();
+    if (req.path === '/store' || req.path.startsWith('/store/')) return next();
+    if (req.path === '/health' || req.path.startsWith('/health/')) return next();
+    const accept = req.headers.accept || '';
+    if (!accept.includes('text/html')) return next();
+    if (path.extname(req.path)) return next();
+    res.sendFile(INDEX_HTML);
+  });
+} else {
+  app.get('/', (req, res) => {
+    res.status(200).send('Server is running. Build the frontend to serve / (npm run build).');
+  });
+}
+
 const PORT = process.env.PORT || 3001;
 app.listen(PORT, () => {
-  console.log(`Local data server listening on http://localhost:${PORT}`);
+  console.log(`Server listening on http://localhost:${PORT}`);
 });

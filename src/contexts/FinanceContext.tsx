@@ -16,38 +16,45 @@ interface FinanceContextType {
 
 const FinanceContext = createContext<FinanceContextType | undefined>(undefined);
 
+const defaultApiBase = import.meta.env.DEV ? 'http://localhost:3001' : '';
+const configuredApiBase = String(import.meta.env.VITE_API_URL ?? '').trim();
+const apiBase = (configuredApiBase || defaultApiBase).replace(/\/$/, '');
+const shouldUseRemoteStore = import.meta.env.DEV || configuredApiBase.length > 0;
+const storeUrl = `${apiBase}/store`;
+
 export function FinanceProvider({ children }: { children: ReactNode }) {
   const [transactions, setTransactions] = useState<Transaction[]>([]);
   const [categories, setCategories] = useState<Category[]>([]);
 
   useEffect(() => {
     (async () => {
-      try {
-        const res = await fetch('http://localhost:3001/store');
-        if (res.ok) {
-          const store = await res.json();
-          setTransactions(store.transactions || []);
-          setCategories(store.categories || []);
-          return;
-        }
-      } catch (e) {
-        // fallback
-      }
       const store = loadStore();
       setTransactions(store.transactions);
       setCategories(store.categories);
+      if (!shouldUseRemoteStore) return;
+      try {
+        const res = await fetch(storeUrl);
+        if (!res.ok) return;
+        const remote = await res.json();
+        setTransactions(remote.transactions || []);
+        setCategories(remote.categories || []);
+      } catch (e) {
+        // ignore
+      }
     })();
   }, []);
 
   useEffect(() => {
     saveStore({ transactions, categories });
+    if (!shouldUseRemoteStore) return;
     (async () => {
       try {
-        await fetch('http://localhost:3001/store', {
+        const res = await fetch(storeUrl, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ transactions, categories }),
         });
+        if (!res.ok) return;
       } catch (e) {
         // ignore if server not running
       }
