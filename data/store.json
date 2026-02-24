@@ -1,0 +1,4444 @@
+{
+  "transactions": [
+    {
+      "id": "mlv3l1irb3khbizuygs",
+      "date": "2025-05-31",
+      "description": "Aymen FBM Payout",
+      "amount": 11609.9,
+      "direction": "income",
+      "category": "Amazon Payout",
+      "source": "Amazon ",
+      "notes": ""
+    },
+    {
+      "id": "mlv3ltp6q1efinj6u6k",
+      "date": "2025-05-31",
+      "description": "Aymen Refunds",
+      "amount": 308.43,
+      "direction": "expense",
+      "category": "Refunds",
+      "source": "Amazon",
+      "notes": ""
+    },
+    {
+      "id": "mlv3mycrasdhfk2hafm",
+      "date": "2025-05-31",
+      "description": "Aymen Veeqo ",
+      "amount": 1128.65,
+      "direction": "expense",
+      "category": "Veeqo",
+      "source": "Veeqo",
+      "notes": ""
+    },
+    {
+      "id": "mlv3nngj1xigbearo4q",
+      "date": "2025-05-31",
+      "description": "Aymen Amazon Shipping Fees",
+      "amount": 35.69,
+      "direction": "expense",
+      "category": "",
+      "source": "Amazon ",
+      "notes": ""
+    },
+    {
+      "id": "mlv3oc916daxgpg2854",
+      "date": "2025-05-31",
+      "description": "Aymen Subscription Fee",
+      "amount": 39.99,
+      "direction": "expense",
+      "category": "",
+      "source": "Amazon",
+      "notes": ""
+    },
+    {
+      "id": "mlv3sxoraums7folb8g",
+      "date": "2025-05-31",
+      "description": "Zouabi Subscription Fee",
+      "amount": 39.99,
+      "direction": "expense",
+      "category": "",
+      "source": "Amazon",
+      "notes": ""
+    },
+    {
+      "id": "mlv3tvw3gm4kjwejtep",
+      "date": "2025-05-31",
+      "description": "Oumaima Payout",
+      "amount": 265.72,
+      "direction": "income",
+      "category": "Amazon Payout",
+      "source": "Amazon",
+      "notes": ""
+    },
+    {
+      "id": "mlv3ufbbsunw9t6s4vm",
+      "date": "2025-05-31",
+      "description": "Oumaima Refunds",
+      "amount": 52.06,
+      "direction": "expense",
+      "category": "Refunds",
+      "source": "Amazon",
+      "notes": ""
+    },
+    {
+      "id": "mlv3ve3s0oynbkizyfti",
+      "date": "2025-05-31",
+      "description": "Oumaima Subscription Fee",
+      "amount": 19.99,
+      "direction": "expense",
+      "category": "",
+      "source": "Amazon",
+      "notes": ""
+    },
+    {
+      "id": "mlv3vxxd4w7z62ixz6b",
+      "date": "2025-05-31",
+      "description": "Oumaima Amazon Shipping Fees",
+      "amount": 35.24,
+      "direction": "expense",
+      "category": "",
+      "source": "Amazon",
+      "notes": ""
+    },
+    {
+      "id": "mlv3wuxw0qq8hkw0xfqh",
+      "date": "2025-05-31",
+      "description": "Mouna Payout",
+      "amount": 9142.17,
+      "direction": "income",
+      "category": "Amazon Payout",
+      "source": "Amazon",
+      "notes": ""
+    },
+    {
+      "id": "mlv3y26nbdcs9v13k9",
+      "date": "2025-05-31",
+      "description": "Mouna Refunds",
+      "amount": 35.13,
+      "direction": "expense",
+      "category": "Refunds",
+      "source": "Amazon",
+      "notes": ""
+    },
+    {
+      "id": "mlv3yyw69v4jvkfk8zs",
+      "date": "2025-05-31",
+      "description": "Mouna Subscription Fee",
+      "amount": 39.99,
+      "direction": "expense",
+      "category": "",
+      "source": "Amazon",
+      "notes": ""
+    },
+    {
+      "id": "mlv3zflvgo5nys2yduh",
+      "date": "2025-05-31",
+      "description": "Mouna Amazon Shipping Fees",
+      "amount": 895.99,
+      "direction": "expense",
+      "category": "",
+      "source": "Amazon",
+      "notes": ""
+    },
+    {
+      "id": "mlv3zz3gxcb4kml77x",
+      "date": "2025-05-31",
+      "description": "Mouna Veeqo",
+      "amount": 99.7,
+      "direction": "expense",
+      "category": "Veeqo",
+      "source": "Mouna Veeqo",
+      "notes": ""
+    },
+    {
+      "id": "mlv40o7ga3ax4409lmk",
+      "date": "2025-05-31",
+      "description": "Sami Payout",
+      "amount": 271.37,
+      "direction": "income",
+      "category": "Amazon Payout",
+      "source": "Amazon",
+      "notes": ""
+    },
+    {
+      "id": "mlv41aucqsdqec79na8",
+      "date": "2025-05-31",
+      "description": "Sami Subscription Fee",
+      "amount": 39.99,
+      "direction": "expense",
+      "category": "",
+      "source": "Amazon",
+      "notes": ""
+    },
+    {
+      "id": "mlv41u78jkzfdoje1kb",
+      "date": "2025-05-31",
+      "description": "Sami Veeqo ",
+      "amount": 24.56,
+      "direction": "expense",
+      "category": "Veeqo",
+      "source": "Veeqo ",
+      "notes": ""
+    },
+    {
+      "id": "mlvfz9dp2rnqx3tsbe9",
+      "date": "2025-05-31",
+      "description": "Mejri Payout",
+      "amount": 379.9075,
+      "direction": "income",
+      "category": "Amazon Payout",
+      "source": "Amazon",
+      "notes": ""
+    },
+    {
+      "id": "mlvfzuovovjyt6vt1k",
+      "date": "2025-05-31",
+      "description": "Mejri Subscription Fee",
+      "amount": 19.99,
+      "direction": "expense",
+      "category": "",
+      "source": "Amazon",
+      "notes": ""
+    },
+    {
+      "id": "mlvg0e9l30hthvm4i3j",
+      "date": "2025-05-31",
+      "description": "Majid Payout",
+      "amount": 1418.8,
+      "direction": "income",
+      "category": "Amazon Payout",
+      "source": "Amazon",
+      "notes": ""
+    },
+    {
+      "id": "mlvg0wglb1qorxbpiqc",
+      "date": "2025-05-31",
+      "description": "Majid Refunds",
+      "amount": 412.16,
+      "direction": "expense",
+      "category": "Refunds",
+      "source": "Amazon",
+      "notes": ""
+    },
+    {
+      "id": "mlvg1eovb7m0wlpavln",
+      "date": "2025-05-31",
+      "description": "Majid Subscription Fee",
+      "amount": 39.99,
+      "direction": "expense",
+      "category": "",
+      "source": "Amazon",
+      "notes": ""
+    },
+    {
+      "id": "mlvg2fuz1m0jbi0yl9n",
+      "date": "2025-05-31",
+      "description": "Majid Veeqo ",
+      "amount": 44.63,
+      "direction": "expense",
+      "category": "Veeqo",
+      "source": "Veeqo ",
+      "notes": ""
+    },
+    {
+      "id": "mlvg32arza5dgq1skhh",
+      "date": "2025-05-31",
+      "description": "Majid Amazon Shipping Fees",
+      "amount": 33.82,
+      "direction": "expense",
+      "category": "",
+      "source": "Amazon",
+      "notes": ""
+    },
+    {
+      "id": "mlvg4d2aw1p8g4ki7f",
+      "date": "2025-05-31",
+      "description": "Labels",
+      "amount": 1279.775,
+      "direction": "expense",
+      "category": "",
+      "source": "Labels",
+      "notes": "Double check"
+    },
+    {
+      "id": "mlvgx4i0zrtkj6yahc",
+      "date": "2025-08-31",
+      "description": "Aymen FBA May09-August31",
+      "amount": 8920.33,
+      "direction": "income",
+      "category": "",
+      "source": "Amazon",
+      "notes": "Payout"
+    },
+    {
+      "id": "mlvgykkkvxs1cu00not",
+      "date": "2025-08-31",
+      "description": "Aymen FBA refunds May 09-Aug 31",
+      "amount": 87.7,
+      "direction": "expense",
+      "category": "Refunds",
+      "source": "Amazon",
+      "notes": ""
+    },
+    {
+      "id": "mlvh4gy8dqtig5mk1iv",
+      "date": "2025-06-30",
+      "description": "Aymen FBM Payout",
+      "amount": 29875.94,
+      "direction": "income",
+      "category": "Amazon Payout",
+      "source": "Amazon",
+      "notes": ""
+    },
+    {
+      "id": "mlvh59lqkda5nclo32j",
+      "date": "2025-06-30",
+      "description": "Aymen Refunds",
+      "amount": 809.05,
+      "direction": "expense",
+      "category": "Refunds",
+      "source": "Amazon",
+      "notes": ""
+    },
+    {
+      "id": "mlvh5td531n4nrlblra",
+      "date": "2025-06-30",
+      "description": "Labels",
+      "amount": 4637.575,
+      "direction": "expense",
+      "category": "",
+      "source": "Labels",
+      "notes": "Double check"
+    },
+    {
+      "id": "mlvh6xsttk6i01wukjt",
+      "date": "2025-06-30",
+      "description": "Aymen Veeqo ",
+      "amount": 1503.75,
+      "direction": "expense",
+      "category": "Veeqo",
+      "source": "Veeqo ",
+      "notes": ""
+    },
+    {
+      "id": "mlvh7xxjzr54syroj9b",
+      "date": "2025-06-30",
+      "description": "Aymen Amazon Shipping Fees",
+      "amount": 34.13,
+      "direction": "expense",
+      "category": "",
+      "source": "Amazon",
+      "notes": ""
+    },
+    {
+      "id": "mlvh8z1gx52cdy4pji",
+      "date": "2025-06-30",
+      "description": "Aymen Subscription Fee",
+      "amount": 39.99,
+      "direction": "expense",
+      "category": "",
+      "source": "Amazon ",
+      "notes": ""
+    },
+    {
+      "id": "mlvh9omxw8wqqxogg29",
+      "date": "2025-06-30",
+      "description": "Aymen A-to-z ",
+      "amount": 47.69,
+      "direction": "expense",
+      "category": "",
+      "source": "Amazon ",
+      "notes": ""
+    },
+    {
+      "id": "mlvhae0aqhc3gyp5vm",
+      "date": "2025-06-30",
+      "description": "Aymen FBA Service Fee",
+      "amount": 119.59,
+      "direction": "expense",
+      "category": "",
+      "source": "Amazon ",
+      "notes": ""
+    },
+    {
+      "id": "mlvhb5zs2ng2aek2loe",
+      "date": "2025-06-30",
+      "description": "Aymen Advertising",
+      "amount": 4.44,
+      "direction": "expense",
+      "category": "",
+      "source": "Amazon ",
+      "notes": ""
+    },
+    {
+      "id": "mlvhea4onyv4dw77h1c",
+      "date": "2025-06-30",
+      "description": "Ellafi Subscription Fee",
+      "amount": 39.99,
+      "direction": "expense",
+      "category": "",
+      "source": "Amazon",
+      "notes": ""
+    },
+    {
+      "id": "mlvhk1q3jz2p34vs8r",
+      "date": "2025-06-30",
+      "description": "Zohsale Subscription Fee",
+      "amount": 39.99,
+      "direction": "expense",
+      "category": "",
+      "source": "Amazon",
+      "notes": ""
+    },
+    {
+      "id": "mlvhkypygvpmmi2142p",
+      "date": "2025-06-30",
+      "description": "Zouabi Payout",
+      "amount": 3323.46,
+      "direction": "income",
+      "category": "Amazon Payout",
+      "source": "Amazon ",
+      "notes": ""
+    },
+    {
+      "id": "mlvhlvl7vlkgmw075kg",
+      "date": "2025-06-30",
+      "description": "Zouabi Refunds",
+      "amount": 220.99,
+      "direction": "expense",
+      "category": "Refunds",
+      "source": "Amazon ",
+      "notes": ""
+    },
+    {
+      "id": "mlvhmrp06z85in1corf",
+      "date": "2025-06-30",
+      "description": "Zouabi Subscription Fee",
+      "amount": 39.99,
+      "direction": "expense",
+      "category": "",
+      "source": "Amazon ",
+      "notes": ""
+    },
+    {
+      "id": "mlvhnedzc4zc5956yb9",
+      "date": "2025-06-30",
+      "description": "Mouna Payout",
+      "amount": 8273.71,
+      "direction": "income",
+      "category": "Amazon Payout",
+      "source": "Amazon ",
+      "notes": ""
+    },
+    {
+      "id": "mlvho81dpd3g7ln7et",
+      "date": "2025-06-30",
+      "description": "Mouna Refunds",
+      "amount": 238.17,
+      "direction": "expense",
+      "category": "Refunds",
+      "source": "Amazon ",
+      "notes": ""
+    },
+    {
+      "id": "mlvhoxfna1id80zoqhm",
+      "date": "2025-06-30",
+      "description": "Mouna Subscription Fee",
+      "amount": 39.99,
+      "direction": "expense",
+      "category": "",
+      "source": "Amazon ",
+      "notes": ""
+    },
+    {
+      "id": "mlvhpssnw0jd275il",
+      "date": "2025-06-30",
+      "description": "Mouna A-to-Z",
+      "amount": 39.59,
+      "direction": "expense",
+      "category": "",
+      "source": "Amazon ",
+      "notes": ""
+    },
+    {
+      "id": "mlvhrdel6vsshct62dl",
+      "date": "2025-06-30",
+      "description": "Majid Payout",
+      "amount": 2572.7,
+      "direction": "income",
+      "category": "Amazon Payout",
+      "source": "Amazon",
+      "notes": ""
+    },
+    {
+      "id": "mlvhsc1zzbzrnc24g1",
+      "date": "2025-06-30",
+      "description": "Majid Refunds",
+      "amount": 383.6,
+      "direction": "expense",
+      "category": "Refunds",
+      "source": "Amazon ",
+      "notes": ""
+    },
+    {
+      "id": "mlvhswng6evek157qc4",
+      "date": "2025-06-30",
+      "description": "Majid Subscription Fee",
+      "amount": 39.99,
+      "direction": "expense",
+      "category": "",
+      "source": "Amazon ",
+      "notes": ""
+    },
+    {
+      "id": "mlvhtidv903jqmxek9",
+      "date": "2025-06-30",
+      "description": "Majid Veeqo",
+      "amount": 71.35,
+      "direction": "expense",
+      "category": "Veeqo",
+      "source": "Veeqo",
+      "notes": ""
+    },
+    {
+      "id": "mlviifprcolwzff4npu",
+      "date": "2025-07-31",
+      "description": "Labels",
+      "amount": 165.83,
+      "direction": "expense",
+      "category": "",
+      "source": "Labels",
+      "notes": ""
+    },
+    {
+      "id": "mlviiypc44qi300sytd",
+      "date": "2025-07-31",
+      "description": "Aymen FBM Payout",
+      "amount": 1065.06,
+      "direction": "income",
+      "category": "",
+      "source": "Amazon ",
+      "notes": ""
+    },
+    {
+      "id": "mlvijjrxlfqfq9y0wpe",
+      "date": "2025-07-31",
+      "description": "Aymen FBM Refunds",
+      "amount": 705.15,
+      "direction": "expense",
+      "category": "Refunds",
+      "source": "Amazon",
+      "notes": ""
+    },
+    {
+      "id": "mlvik57g0b1lu6x57oxs",
+      "date": "2025-07-31",
+      "description": "Aymen Veeqo ",
+      "amount": 127.71,
+      "direction": "expense",
+      "category": "",
+      "source": "Veeqo ",
+      "notes": ""
+    },
+    {
+      "id": "mlviknds1nnp2o2bi33",
+      "date": "2025-07-31",
+      "description": "Aymen Amazon Shipping",
+      "amount": 9.21,
+      "direction": "expense",
+      "category": "",
+      "source": "Amazon ",
+      "notes": ""
+    },
+    {
+      "id": "mlvilapd1c1f0q4f9ct",
+      "date": "2025-07-31",
+      "description": "Aymen Subscription Fee",
+      "amount": 39.99,
+      "direction": "expense",
+      "category": "",
+      "source": "Amazon ",
+      "notes": ""
+    },
+    {
+      "id": "mlvilt18dxe4trpe08c",
+      "date": "2025-07-31",
+      "description": "Aymen A-to-Z",
+      "amount": 16.28,
+      "direction": "expense",
+      "category": "",
+      "source": "Amazon ",
+      "notes": ""
+    },
+    {
+      "id": "mlvimpuhr4pbuellonp",
+      "date": "2025-07-31",
+      "description": "Aymen FBA Service Fee",
+      "amount": 187.71,
+      "direction": "expense",
+      "category": "",
+      "source": "Amazon ",
+      "notes": ""
+    },
+    {
+      "id": "mlvinsk5ko2yuatre2",
+      "date": "2025-07-31",
+      "description": "Aymen Advertising",
+      "amount": 50.79,
+      "direction": "expense",
+      "category": "",
+      "source": "Amazon ",
+      "notes": ""
+    },
+    {
+      "id": "mlvip5l1ihqiobwbt4",
+      "date": "2025-07-31",
+      "description": "Ellafi Payout",
+      "amount": 8402.23,
+      "direction": "income",
+      "category": "",
+      "source": "Amazon ",
+      "notes": ""
+    },
+    {
+      "id": "mlviq6xcj81vvgb9svn",
+      "date": "2025-07-31",
+      "description": "Ellafi Refunds",
+      "amount": 689.53,
+      "direction": "expense",
+      "category": "Refunds",
+      "source": "Amazon ",
+      "notes": ""
+    },
+    {
+      "id": "mlviqmdv6onzd5bti4p",
+      "date": "2025-07-31",
+      "description": "Ellafi Veeqo ",
+      "amount": 2210.59,
+      "direction": "expense",
+      "category": "",
+      "source": "Veeqo ",
+      "notes": ""
+    },
+    {
+      "id": "mlvirdv1jh9ktxzbn5",
+      "date": "2025-07-31",
+      "description": "Ellafi Subscription Fee",
+      "amount": 39.99,
+      "direction": "expense",
+      "category": "",
+      "source": "Amazon ",
+      "notes": ""
+    },
+    {
+      "id": "mlvismepv7w6b31h8wp",
+      "date": "2025-07-31",
+      "description": "Zohsale Payout",
+      "amount": 6568.76,
+      "direction": "income",
+      "category": "",
+      "source": "Amazon ",
+      "notes": ""
+    },
+    {
+      "id": "mlvit8l4nmbvhky7usm",
+      "date": "2025-07-31",
+      "description": "Zohsale Refunds",
+      "amount": 657.64,
+      "direction": "expense",
+      "category": "Refunds",
+      "source": "Amazon ",
+      "notes": ""
+    },
+    {
+      "id": "mlviua2tozetvl28n0k",
+      "date": "2025-07-31",
+      "description": "Zohsale Veeqo ",
+      "amount": 4835.02,
+      "direction": "expense",
+      "category": "",
+      "source": "Veeqo ",
+      "notes": ""
+    },
+    {
+      "id": "mlviv58seaztglbn42r",
+      "date": "2025-07-31",
+      "description": "Zohsale Subscription Fee",
+      "amount": 39.99,
+      "direction": "expense",
+      "category": "",
+      "source": "Amazon",
+      "notes": ""
+    },
+    {
+      "id": "mlviwaes1zr1r22ythfg",
+      "date": "2025-07-31",
+      "description": "Zohsale Amazon Shipping",
+      "amount": 14.96,
+      "direction": "expense",
+      "category": "",
+      "source": "Amazon ",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0fz6x3qy8g5n",
+      "date": "2025-07-31",
+      "description": "Zouabi Payout",
+      "amount": 2356.72,
+      "direction": "income",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0fcqpn5k53n1d",
+      "date": "2025-07-31",
+      "description": "Zouabi Refunds",
+      "amount": 544.01,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0fn02acmxty6",
+      "date": "2025-07-31",
+      "description": "Zouabi Subscription Fee",
+      "amount": 39.99,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0fbvy94s714vu",
+      "date": "2025-07-31",
+      "description": "Zouabi Veeqo",
+      "amount": 35.61,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0fi8pxrd2031",
+      "date": "2025-07-31",
+      "description": "Mouna Payout",
+      "amount": 1373.33,
+      "direction": "income",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0f1xkbpmk38h7h",
+      "date": "2025-07-31",
+      "description": "Mouna Refunds",
+      "amount": 363.66,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0f2rbc2cb13u8",
+      "date": "2025-07-31",
+      "description": "Mouna Subscription Fee",
+      "amount": 39.99,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0f5jl95x6zwp6",
+      "date": "2025-07-31",
+      "description": "Mouna Veeqo",
+      "amount": 43,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0f1peccaxyyfu",
+      "date": "2025-07-31",
+      "description": "Mouna Amazon Shipping",
+      "amount": 457.79,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0fbkddcbxsrp",
+      "date": "2025-07-31",
+      "description": "Majid Payout",
+      "amount": 2761.17,
+      "direction": "income",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0foyqq9azw41p",
+      "date": "2025-07-31",
+      "description": "Majid Refunds",
+      "amount": 1220.54,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0fs7f8ke4j9t",
+      "date": "2025-07-31",
+      "description": "Majid Subscription Fee",
+      "amount": 39.99,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0fr3w7o8q7c4b",
+      "date": "2025-07-31",
+      "description": "Majid Veeqo",
+      "amount": 330.61,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0f1o445laprxg",
+      "date": "2025-07-31",
+      "description": "Majid FBA Fees",
+      "amount": 88.6,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0fdqffr3nw9f9",
+      "date": "2025-08-31",
+      "description": "Aymen FBM Payout",
+      "amount": 1912.74,
+      "direction": "income",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0f6swbe6gxc73",
+      "date": "2025-08-31",
+      "description": "Aymen Refunds",
+      "amount": 637.59,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0fhm367cfa3v",
+      "date": "2025-08-31",
+      "description": "Aymen Veeqo",
+      "amount": 240.08,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0fytpvmsawo5h",
+      "date": "2025-08-31",
+      "description": "Aymen Amazon Shipping",
+      "amount": 1.04,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0f0n1w051wh2ud",
+      "date": "2025-08-31",
+      "description": "Aymen Subscription Fee",
+      "amount": 39.99,
+      "direction": "income",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0fxuli350xe3l",
+      "date": "2025-08-31",
+      "description": "Aymen A-to-Z",
+      "amount": 31.09,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0f3ms70cflzy",
+      "date": "2025-08-31",
+      "description": "Aymen FBA Service Fee",
+      "amount": 104.76,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0fj5ot41swgxa",
+      "date": "2025-08-31",
+      "description": "Ellafi Payout",
+      "amount": 362.46,
+      "direction": "income",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0f69z5616vaqg",
+      "date": "2025-08-31",
+      "description": "Ellafi Refunds",
+      "amount": 647.57,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0f8dsr8g7tqad",
+      "date": "2025-08-31",
+      "description": "Ellafi Veeqo",
+      "amount": 75.5,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0fmscem1tjy2",
+      "date": "2025-08-31",
+      "description": "Ellafi Subscription Fee",
+      "amount": 39.99,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0fpwjblk05z5p",
+      "date": "2025-08-31",
+      "description": "Ellafi Amazon Shipping",
+      "amount": 47.93,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0f1ux4ew7rg6t",
+      "date": "2025-08-31",
+      "description": "Zohsale Payout",
+      "amount": 14781.44,
+      "direction": "income",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0f54y7wpu92ch",
+      "date": "2025-08-31",
+      "description": "Zohsale Refunds",
+      "amount": 3059.49,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0fcaxiw7yb9u",
+      "date": "2025-08-31",
+      "description": "Zohsale Veeqo",
+      "amount": 362.28,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0f494sn74zssl",
+      "date": "2025-08-31",
+      "description": "Zohsale Subscription Fee",
+      "amount": 39.99,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0fim83c2l4qh",
+      "date": "2025-08-31",
+      "description": "Zohsale Amazon Shipping",
+      "amount": 33.52,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0fyp2o3ebl2l",
+      "date": "2025-08-31",
+      "description": "Zouabi Payout",
+      "amount": 1200.48,
+      "direction": "income",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0fpjac3kdvs",
+      "date": "2025-08-31",
+      "description": "Zouabi Refunds",
+      "amount": 607.4,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0f79suz2l8ghv",
+      "date": "2025-08-31",
+      "description": "Zouabi Subscription Fee",
+      "amount": 39.99,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0fv9v4l0853dh",
+      "date": "2025-08-31",
+      "description": "Zouabi Veeqo",
+      "amount": 250.51,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0flhavpvplal",
+      "date": "2025-08-31",
+      "description": "Mouna Payout",
+      "amount": 345.66,
+      "direction": "income",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0fdi8g9kty2l6",
+      "date": "2025-08-31",
+      "description": "Mouna Refunds",
+      "amount": 212.79,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0fggvhvwiwocn",
+      "date": "2025-08-31",
+      "description": "Mouna Subscription Fee",
+      "amount": 39.99,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0f4d34mvr4ojc",
+      "date": "2025-08-31",
+      "description": "Mouna Veeqo",
+      "amount": 72.77,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0fml2sprkqou",
+      "date": "2025-08-31",
+      "description": "Majid Payout",
+      "amount": 4784.59,
+      "direction": "income",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0f1y88zvi1f8x",
+      "date": "2025-08-31",
+      "description": "Majid Refunds",
+      "amount": 950.14,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0fp0jdou0g76g",
+      "date": "2025-08-31",
+      "description": "Majid Subscription Fee",
+      "amount": 39.99,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0fel4647s9epl",
+      "date": "2025-08-31",
+      "description": "Majid Veeqo",
+      "amount": 374.78,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0fvjh6wxo4k6a",
+      "date": "2025-08-31",
+      "description": "Majid FBA  fees",
+      "amount": 440.05,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjju0f0rzo7f0lwq7i",
+      "date": "2025-08-31",
+      "description": "Majid FBA Reimbursement",
+      "amount": 58.68,
+      "direction": "income",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend4sx3sh67xgl",
+      "date": "2025-05-12",
+      "description": "Costco",
+      "amount": 42.32,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendz4udg5lpc9g",
+      "date": "2025-05-12",
+      "description": "Costco",
+      "amount": 474.26,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendkzi5e1oheum",
+      "date": "2025-05-13",
+      "description": "Costco",
+      "amount": 411.77,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendedqvs87rdcu",
+      "date": "2025-05-21",
+      "description": "Costco",
+      "amount": 605.21,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendw96bxm5t70o",
+      "date": "2025-05-21",
+      "description": "Walmart",
+      "amount": 25.34,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendvybjdggxmfg",
+      "date": "2025-05-22",
+      "description": "Costco",
+      "amount": 70.07,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendvxqml1o3y0r",
+      "date": "2025-05-22",
+      "description": "Costco",
+      "amount": 111.92,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendpuslz49bvqi",
+      "date": "2025-05-22",
+      "description": "Costco",
+      "amount": 586.43,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend5hbch9b0tzj",
+      "date": "2025-05-22",
+      "description": "Costco",
+      "amount": 15.79,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend2zaajk1clu9",
+      "date": "2025-05-23",
+      "description": "Costco",
+      "amount": 74.06,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendp3d90paelqh",
+      "date": "2025-05-23",
+      "description": "Costco",
+      "amount": 92.45,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendhp7euisfdhw",
+      "date": "2025-05-23",
+      "description": "Costco",
+      "amount": 288.8,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend277dq91tun4",
+      "date": "2025-05-23",
+      "description": "Costco",
+      "amount": 1582.82,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend0kmx1uhzcl6f",
+      "date": "2025-05-23",
+      "description": "Costco",
+      "amount": 79.35,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendi56l9cuk77",
+      "date": "2025-05-23",
+      "description": "Sams",
+      "amount": 43.37,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend49zbjruzci2",
+      "date": "2025-05-23",
+      "description": "Walmart",
+      "amount": 51.82,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend6ct6w9mesiv",
+      "date": "2025-05-23",
+      "description": "HomeDepot",
+      "amount": 135.49,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend36yw8wz4mc",
+      "date": "2025-05-25",
+      "description": "Costco",
+      "amount": 3568.25,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendfctdd2t5r7b",
+      "date": "2025-05-25",
+      "description": "Sams",
+      "amount": 18.47,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendrc1i3zwiuv",
+      "date": "2025-05-25",
+      "description": "Sams",
+      "amount": 245.67,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendj1oeqdjw93i",
+      "date": "2025-05-26",
+      "description": "Sams",
+      "amount": 599.6,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendwyj8pmwlh4",
+      "date": "2025-05-26",
+      "description": "Sams",
+      "amount": 899.4,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendp9hbixl7jn8",
+      "date": "2025-05-26",
+      "description": "Sams",
+      "amount": 87.43,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendvcu5fl40r7h",
+      "date": "2025-05-27",
+      "description": "Costco",
+      "amount": 535.6,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendqgbdrirvfe",
+      "date": "2025-05-27",
+      "description": "Costco",
+      "amount": 2036.71,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendjwruhnh7ief",
+      "date": "2025-05-27",
+      "description": "Walmart",
+      "amount": 62.64,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendesdipwk826",
+      "date": "2025-05-27",
+      "description": "HomeDepot",
+      "amount": 97.21,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend0glsni62zmob",
+      "date": "2025-05-27",
+      "description": "HomeDepot",
+      "amount": 135.23,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend6ekwbmko1hi",
+      "date": "2025-05-28",
+      "description": "HomeDepot",
+      "amount": 96.65,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendn0y7t30d8db",
+      "date": "2025-05-28",
+      "description": "Costco",
+      "amount": 403.42,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend4injahxnecc",
+      "date": "2025-05-28",
+      "description": "Sams",
+      "amount": 45.38,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuends69eexrb7cm",
+      "date": "2025-05-28",
+      "description": "Sams",
+      "amount": 186.58,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendmy2dvl75o9e",
+      "date": "2025-05-28",
+      "description": "HomeDepot",
+      "amount": 19.44,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendg92iufnhntr",
+      "date": "2025-05-29",
+      "description": "Costco",
+      "amount": 627.32,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendrb8enqkixrp",
+      "date": "2025-05-29",
+      "description": "Costco",
+      "amount": 70.08,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendbdu1o2j0ffp",
+      "date": "2025-05-29",
+      "description": "Costco",
+      "amount": 627.32,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendxw9w8iyues",
+      "date": "2025-05-29",
+      "description": "Walmart",
+      "amount": 35.63,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendn4z3kvc1bw",
+      "date": "2025-05-29",
+      "description": "Sams",
+      "amount": 64.02,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendh944n8ed7gd",
+      "date": "2025-05-29",
+      "description": "Sams",
+      "amount": 108.87,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendvt9c9mxjuaf",
+      "date": "2025-05-29",
+      "description": "HomeDepot",
+      "amount": 19.44,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend66rxsh13976",
+      "date": "2025-05-30",
+      "description": "Costco",
+      "amount": 618.32,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendvvxxay8lvpo",
+      "date": "2025-05-30",
+      "description": "Costco",
+      "amount": 185.84,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendgskh9lfet17",
+      "date": "2025-05-30",
+      "description": "Sams",
+      "amount": 21.34,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend1cc0dtu28tj",
+      "date": "2025-05-30",
+      "description": "Sams",
+      "amount": 32.39,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendmplxb56bcpf",
+      "date": "2025-05-30",
+      "description": "Sams",
+      "amount": 42.68,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend35k8wfmwfio",
+      "date": "2025-05-30",
+      "description": "Sams",
+      "amount": 41.86,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendd7ebl1lipz9",
+      "date": "2025-06-01",
+      "description": "HomeDepot",
+      "amount": 77.77,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendbh4aih90a54",
+      "date": "2025-06-01",
+      "description": "Sams",
+      "amount": 50.94,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendryk42vo3ju",
+      "date": "2025-06-01",
+      "description": "Sams",
+      "amount": 86.8,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendsmupggfg4sp",
+      "date": "2025-06-01",
+      "description": "Costco",
+      "amount": 216.85,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend4vxmc1n75bx",
+      "date": "2025-06-01",
+      "description": "Costco",
+      "amount": 1293.8,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend4ff2o5a6qiv",
+      "date": "2025-06-01",
+      "description": "HomeDepot",
+      "amount": 115.74,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend9umyq7vcll",
+      "date": "2025-06-02",
+      "description": "Costco",
+      "amount": 157.09,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendyh2w92bm9jq",
+      "date": "2025-06-02",
+      "description": "Costco",
+      "amount": 47.56,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend3knrr38jyhb",
+      "date": "2025-06-02",
+      "description": "Costco",
+      "amount": 396.68,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendlm6jy8wkpw8",
+      "date": "2025-06-02",
+      "description": "Sams",
+      "amount": 67.01,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendw6yj5mfgpge",
+      "date": "2025-06-02",
+      "description": "Walmart",
+      "amount": 75.69,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend7ssq9ci2qhw",
+      "date": "2025-06-02",
+      "description": "HomeDepot",
+      "amount": 58.33,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendmt7amjfthhr",
+      "date": "2025-06-02",
+      "description": "Walmart",
+      "amount": 43.31,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend675t1otm3t",
+      "date": "2025-06-03",
+      "description": "Costco",
+      "amount": 33.97,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendii9r3lcubp",
+      "date": "2025-06-03",
+      "description": "Costco",
+      "amount": 372.75,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendbo2qiygkmz",
+      "date": "2025-06-03",
+      "description": "HomeDepot",
+      "amount": 38.88,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendtj5oqn2uvu",
+      "date": "2025-06-03",
+      "description": "Walmart",
+      "amount": 558.25,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendopwc4jvz04i",
+      "date": "2025-06-04",
+      "description": "Costco",
+      "amount": 23.98,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend4e1rh0ptwi1",
+      "date": "2025-06-04",
+      "description": "Costco",
+      "amount": 1123.89,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend7pudkpn3u5v",
+      "date": "2025-06-04",
+      "description": "HomeDepot",
+      "amount": 180.55,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend7impm5cp3d3",
+      "date": "2025-06-05",
+      "description": "Costco",
+      "amount": 1493.1,
+      "direction": "income",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend17p4a5led8j",
+      "date": "2025-06-05",
+      "description": "Costco",
+      "amount": 11.99,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendl0ncnv96a1",
+      "date": "2025-06-05",
+      "description": "Costco",
+      "amount": 14.69,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendf8p90yywrwt",
+      "date": "2025-06-05",
+      "description": "Costco",
+      "amount": 82.93,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendiyemqawuc2",
+      "date": "2025-06-05",
+      "description": "Costco",
+      "amount": 253.58,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendxdyupnps2db",
+      "date": "2025-06-06",
+      "description": "Costco",
+      "amount": 83,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendtpxku5k540f",
+      "date": "2025-06-06",
+      "description": "Costco",
+      "amount": 851.3,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend6ea5rkl2ex5",
+      "date": "2025-06-06",
+      "description": "Costco",
+      "amount": 64.95,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend6s2bd769ljb",
+      "date": "2025-06-06",
+      "description": "Sams",
+      "amount": 142.52,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendzf8i1xoo9pb",
+      "date": "2025-06-06",
+      "description": "Sams",
+      "amount": 33.39,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendv8m69w2ggji",
+      "date": "2025-06-06",
+      "description": "HomeDepot",
+      "amount": 116.13,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendeqtyfis6ni8",
+      "date": "2025-06-07",
+      "description": "Walmart",
+      "amount": 41.04,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendjpfartopti",
+      "date": "2025-06-08",
+      "description": "Costco",
+      "amount": 1001.02,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend2qjwuf761bu",
+      "date": "2025-06-08",
+      "description": "Costco",
+      "amount": 133.9,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendrs8dwxlubs",
+      "date": "2025-06-08",
+      "description": "Sams",
+      "amount": 64.78,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend0z7mc6quuz6",
+      "date": "2025-06-08",
+      "description": "HomeDepot",
+      "amount": 154.63,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendrjs0t60bg5",
+      "date": "2025-06-09",
+      "description": "Costco",
+      "amount": 528.53,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend1x8dxpgiwnn",
+      "date": "2025-06-09",
+      "description": "Costco",
+      "amount": 40.98,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendok796112gg",
+      "date": "2025-06-09",
+      "description": "Costco",
+      "amount": 29.98,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend9hys4vmegtb",
+      "date": "2025-06-09",
+      "description": "Sams",
+      "amount": 14.48,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendptr6h800rg",
+      "date": "2025-06-09",
+      "description": "Sams",
+      "amount": 384.88,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend5xod2zbzy6",
+      "date": "2025-06-09",
+      "description": "Sams",
+      "amount": 95.59,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendhpirw4k83bn",
+      "date": "2025-06-10",
+      "description": "Costco",
+      "amount": 689.52,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendf1jmz2nvflq",
+      "date": "2025-06-10",
+      "description": "Costco",
+      "amount": 105.92,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendsicmh0nwxm",
+      "date": "2025-06-10",
+      "description": "Sams",
+      "amount": 70.89,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendugh71t7qx9",
+      "date": "2025-06-10",
+      "description": "Sams",
+      "amount": 553.38,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendivtutxu7gfk",
+      "date": "2025-06-10",
+      "description": "HomeDepot",
+      "amount": 77.77,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendoqj8bu30g2r",
+      "date": "2025-06-10",
+      "description": "Walmart",
+      "amount": 7.09,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend6jejpubydg6",
+      "date": "2025-06-11",
+      "description": "Costco",
+      "amount": 711.9,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend5m078061qfw",
+      "date": "2025-06-11",
+      "description": "Costco",
+      "amount": 173.86,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendpudk0c1awt",
+      "date": "2025-06-11",
+      "description": "Sams",
+      "amount": 631.32,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendmh1qzw2ptf",
+      "date": "2025-06-11",
+      "description": "Sams",
+      "amount": 32.39,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendqon9sbpto0s",
+      "date": "2025-06-11",
+      "description": "Walmart",
+      "amount": 3.54,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend0hxef8atyolb",
+      "date": "2025-06-11",
+      "description": "HomeDepot",
+      "amount": 77.16,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend0cg2ftfgs796",
+      "date": "2025-06-11",
+      "description": "HomeDepot",
+      "amount": 77.86,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendr0aw3cfqebs",
+      "date": "2025-06-12",
+      "description": "Other",
+      "amount": 756.95,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendt6xhcyvhdlm",
+      "date": "2025-06-12",
+      "description": "Sams",
+      "amount": 67.92,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuenduzjkxskg1s",
+      "date": "2025-06-12",
+      "description": "Sams",
+      "amount": 33.11,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend6u602339w7e",
+      "date": "2025-06-12",
+      "description": "Costco",
+      "amount": 736.49,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendla3baha336l",
+      "date": "2025-06-12",
+      "description": "Costco",
+      "amount": 50,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendv5i21v9yune",
+      "date": "2025-06-12",
+      "description": "Walmart",
+      "amount": 73.13,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend65l7pzenwt5",
+      "date": "2025-06-12",
+      "description": "Costco",
+      "amount": 203.84,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend9n1fa23kgx7",
+      "date": "2025-06-13",
+      "description": "Costco",
+      "amount": 742.21,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendccavak2btju",
+      "date": "2025-06-13",
+      "description": "Costco",
+      "amount": 235.8,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendd887lksvxam",
+      "date": "2025-06-13",
+      "description": "Walmart",
+      "amount": 27.06,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendicz4gorvvgm",
+      "date": "2025-06-13",
+      "description": "Walmart",
+      "amount": 18.63,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendjkarlgeu6sa",
+      "date": "2025-06-13",
+      "description": "Sams",
+      "amount": 113.2,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendl5rxyu9oe0q",
+      "date": "2025-06-13",
+      "description": "HomeDepot",
+      "amount": 38.88,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend0s3d9dfdurij",
+      "date": "2025-06-16",
+      "description": "Costco",
+      "amount": 746.46,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendji6tmr08ntl",
+      "date": "2025-06-16",
+      "description": "Costco",
+      "amount": 1520.9,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend3ftm3wx4uq",
+      "date": "2025-06-16",
+      "description": "Costco",
+      "amount": 21.98,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendaxw57pqe7bm",
+      "date": "2025-06-16",
+      "description": "Costco",
+      "amount": 50.05,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend8xi0buawfwf",
+      "date": "2025-06-16",
+      "description": "Sams",
+      "amount": 161.82,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendrziygpst2x",
+      "date": "2025-06-16",
+      "description": "Sams",
+      "amount": 102.27,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend6wm8qtely4p",
+      "date": "2025-06-16",
+      "description": "Walmart",
+      "amount": 81.29,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendb00u2pnyd3p",
+      "date": "2025-06-16",
+      "description": "HomeDepot",
+      "amount": 137.51,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendpn5n4v1zndp",
+      "date": "2025-06-16",
+      "description": "HomeDepot",
+      "amount": 74.04,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend3vop5d7vuyv",
+      "date": "2025-06-16",
+      "description": "HomeDepot",
+      "amount": 102.7,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendlf1kerpf5sc",
+      "date": "2025-06-16",
+      "description": "Walmart",
+      "amount": 26.55,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendsdb70la4u1f",
+      "date": "2025-06-17",
+      "description": "Costco",
+      "amount": 480.65,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend8wt1864wjz",
+      "date": "2025-06-17",
+      "description": "Walmart",
+      "amount": 29.9,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendxt9aem7hoc",
+      "date": "2025-06-17",
+      "description": "Walmart",
+      "amount": 5.48,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendyrqkdcvqe9d",
+      "date": "2025-06-17",
+      "description": "Costco",
+      "amount": 53.48,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendl5iclvfntwq",
+      "date": "2025-06-17",
+      "description": "HomeDepot",
+      "amount": 74.28,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendwn9ojyk7zze",
+      "date": "2025-06-17",
+      "description": "Sams",
+      "amount": 71.38,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendfpvgha9qbpk",
+      "date": "2025-06-17",
+      "description": "Sams",
+      "amount": 67.92,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendvqzeesewxfn",
+      "date": "2025-06-17",
+      "description": "Costco",
+      "amount": 198.87,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendrydas0v3v5o",
+      "date": "2025-06-18",
+      "description": "Costco",
+      "amount": 432.82,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendr8ltlopn4wo",
+      "date": "2025-06-18",
+      "description": "Costco",
+      "amount": 343.76,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend4b1ihsvt0r4",
+      "date": "2025-06-18",
+      "description": "Costco",
+      "amount": 50.18,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendupoa3hmpkek",
+      "date": "2025-06-18",
+      "description": "Costco",
+      "amount": 74.06,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendubcbzb1rjs",
+      "date": "2025-06-18",
+      "description": "Costco",
+      "amount": 79.35,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend99ouiu5vxf",
+      "date": "2025-06-18",
+      "description": "HomeDepot",
+      "amount": 135.49,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendron4r02nn6",
+      "date": "2025-06-18",
+      "description": "Sams",
+      "amount": 51.74,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendyctdeh5lngq",
+      "date": "2025-06-20",
+      "description": "Costco",
+      "amount": 552.31,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend0aus4stdxwnr",
+      "date": "2025-06-20",
+      "description": "Costco",
+      "amount": 57.96,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendgv72otax1mp",
+      "date": "2025-06-20",
+      "description": "Costco",
+      "amount": 300.89,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendjoey4puh67",
+      "date": "2025-06-20",
+      "description": "Costco",
+      "amount": 182.46,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend0en2tbep3a3u",
+      "date": "2025-06-20",
+      "description": "Sams",
+      "amount": 97.24,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendts3v2bpv2bd",
+      "date": "2025-06-20",
+      "description": "Sams",
+      "amount": 25.74,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendihz980j9p4",
+      "date": "2025-06-20",
+      "description": "Walmart",
+      "amount": 53.07,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuende6mya0j5p7",
+      "date": "2025-06-20",
+      "description": "HomeDepot",
+      "amount": 38.33,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendawhgktu3fof",
+      "date": "2025-06-20",
+      "description": "Sams",
+      "amount": 62.07,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendcny7389kvwt",
+      "date": "2025-06-23",
+      "description": "Costco",
+      "amount": 543.75,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendnpuejypu7c8",
+      "date": "2025-06-23",
+      "description": "Costco",
+      "amount": 58.19,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendzmrxw9rlbhk",
+      "date": "2025-06-23",
+      "description": "Walmart",
+      "amount": 26.99,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend0hcn1npowdgn",
+      "date": "2025-06-23",
+      "description": "Sams",
+      "amount": 18.63,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend9m3yv98xvhr",
+      "date": "2025-06-23",
+      "description": "Sams",
+      "amount": 51.96,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendyxneojgzlsp",
+      "date": "2025-06-23",
+      "description": "HomeDepot",
+      "amount": 77.36,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendywmusjpff2",
+      "date": "2025-06-24",
+      "description": "Costco",
+      "amount": 43.96,
+      "direction": "income",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend7cukomqaa4e",
+      "date": "2025-06-24",
+      "description": "Costco",
+      "amount": 219.26,
+      "direction": "income",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend77jy0e5trl2",
+      "date": "2025-06-24",
+      "description": "Costco",
+      "amount": 141.11,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendign41qbxj3f",
+      "date": "2025-06-24",
+      "description": "Costco",
+      "amount": 50.04,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendr0l0ys4juc9",
+      "date": "2025-06-26",
+      "description": "Costco",
+      "amount": 141.67,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendg82wfa8q74",
+      "date": "2025-06-26",
+      "description": "Costco",
+      "amount": 14.99,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendomml7o8pgod",
+      "date": "2025-06-27",
+      "description": "HomeDepot",
+      "amount": 77.16,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendgyn6n65c71n",
+      "date": "2025-06-27",
+      "description": "Costco",
+      "amount": 258.6,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendy8tblemh3w",
+      "date": "2025-06-30",
+      "description": "Walmart",
+      "amount": 29.23,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendahfkc5es4gd",
+      "date": "2025-06-30",
+      "description": "Costco",
+      "amount": 23.98,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendw7tyo57rcn7",
+      "date": "2025-06-30",
+      "description": "Costco",
+      "amount": 192.25,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuenda60whhg7hnv",
+      "date": "2025-06-30",
+      "description": "Costco",
+      "amount": 50.04,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend6rai9513la2",
+      "date": "2025-07-01",
+      "description": "Costco",
+      "amount": 100.8,
+      "direction": "income",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendp5od70eip9",
+      "date": "2025-07-01",
+      "description": "Costco",
+      "amount": 418.9,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend41nvdlg49dj",
+      "date": "2025-07-01",
+      "description": "Sams",
+      "amount": 441.18,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend9usylmwtme8",
+      "date": "2025-07-01",
+      "description": "Walmart",
+      "amount": 25.92,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuends29klvy5ld",
+      "date": "2025-07-01",
+      "description": "HomeDepot",
+      "amount": 40.53,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendwuswrm2chp",
+      "date": "2025-07-02",
+      "description": "Walmart",
+      "amount": 76.46,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendb5dt5tzoqyn",
+      "date": "2025-07-03",
+      "description": "Costco",
+      "amount": 209.99,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendkpiuxx2m7m",
+      "date": "2025-07-03",
+      "description": "Costco",
+      "amount": 390.5,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend501azlhkpba",
+      "date": "2025-07-03",
+      "description": "Trader J",
+      "amount": 193.67,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendr3qidfdldgl",
+      "date": "2025-07-03",
+      "description": "Sams",
+      "amount": 285.48,
+      "direction": "income",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendtjug0ho62em",
+      "date": "2025-07-03",
+      "description": "Sams",
+      "amount": 13.76,
+      "direction": "income",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendqelzhafhktj",
+      "date": "2025-07-03",
+      "description": "Sams",
+      "amount": 22.64,
+      "direction": "income",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendfwr445ns6zs",
+      "date": "2025-07-03",
+      "description": "HomeDepot",
+      "amount": 32.84,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendkqyzhv5e08",
+      "date": "2025-07-07",
+      "description": "Costco",
+      "amount": 139.94,
+      "direction": "income",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendi2m73f1kug",
+      "date": "2025-07-07",
+      "description": "Costco",
+      "amount": 10.99,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend6bv788zceou",
+      "date": "2025-07-07",
+      "description": "Trader J",
+      "amount": 219.7,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendn52rxsiunek",
+      "date": "2025-07-07",
+      "description": "Costco",
+      "amount": 262.86,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendgz1rsc2bzs",
+      "date": "2025-07-07",
+      "description": "Sams",
+      "amount": 48.14,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendgcvgg4zmmr5",
+      "date": "2025-07-08",
+      "description": "Walmart",
+      "amount": 11.92,
+      "direction": "income",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendidnr342a9gn",
+      "date": "2025-07-08",
+      "description": "Walmart",
+      "amount": 11.92,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend6ljm794lc8s",
+      "date": "2025-07-08",
+      "description": "Sams",
+      "amount": 108.84,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend11ydqcoyty8s",
+      "date": "2025-07-08",
+      "description": "Walmart",
+      "amount": 11.52,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendtfml8r8dswi",
+      "date": "2025-07-08",
+      "description": "Costco",
+      "amount": 50,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendxru16l69ix9",
+      "date": "2025-07-08",
+      "description": "Costco",
+      "amount": 365.7,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendqvx9x14om",
+      "date": "2025-07-08",
+      "description": "Trader J",
+      "amount": 212.19,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend6lzy0ibd9nd",
+      "date": "2025-07-09",
+      "description": "Trader J",
+      "amount": 93.79,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendv23u8g37cz9",
+      "date": "2025-07-09",
+      "description": "Costco",
+      "amount": 47.61,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendiyy4pcl2479",
+      "date": "2025-07-09",
+      "description": "Costco",
+      "amount": 344.31,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendarayt89yk",
+      "date": "2025-07-09",
+      "description": "Walmart",
+      "amount": 11.52,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendjkvw7f07npj",
+      "date": "2025-07-10",
+      "description": "HomeDepot",
+      "amount": 38.58,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendjkzbcn8wvji",
+      "date": "2025-07-10",
+      "description": "Trader J",
+      "amount": 433.29,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendzpl2kpa2gug",
+      "date": "2025-07-10",
+      "description": "Costco",
+      "amount": 551.47,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendfm4c2j6166e",
+      "date": "2025-07-11",
+      "description": "Costco",
+      "amount": 50,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuenda2jfpvn1rlp",
+      "date": "2025-07-11",
+      "description": "Costco",
+      "amount": 167.42,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendhsy3knc4b3j",
+      "date": "2025-07-11",
+      "description": "Trader J",
+      "amount": 644.08,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuende7t2w31s8qr",
+      "date": "2025-07-14",
+      "description": "Walmart",
+      "amount": 3.54,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuende2kkz03mf4t",
+      "date": "2025-07-14",
+      "description": "Trader J",
+      "amount": 95.37,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuenddfcl77xsxxa",
+      "date": "2025-07-14",
+      "description": "Trader J",
+      "amount": 243.03,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendp8lc9sn6xq8",
+      "date": "2025-07-14",
+      "description": "Costco",
+      "amount": 17.79,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend5mx2yaydawc",
+      "date": "2025-07-14",
+      "description": "Costco",
+      "amount": 296.98,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendikztp9jiyi",
+      "date": "2025-07-14",
+      "description": "Trader J",
+      "amount": 50.22,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuenddapwjrgx29u",
+      "date": "2025-07-15",
+      "description": "Costco",
+      "amount": 55.96,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendsf58z1pngq",
+      "date": "2025-07-15",
+      "description": "Costco",
+      "amount": 333.19,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendmrq5r130rc",
+      "date": "2025-07-15",
+      "description": "Trader J",
+      "amount": 225.3,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend00bqxpabgzpb",
+      "date": "2025-07-15",
+      "description": "Trader J",
+      "amount": 136.73,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendo0hlsdmzbp",
+      "date": "2025-07-16",
+      "description": "Costco",
+      "amount": 66.42,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendl6satjmt79",
+      "date": "2025-07-16",
+      "description": "Trader J",
+      "amount": 92.82,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendzejyou8t9u",
+      "date": "2025-07-17",
+      "description": "Costco",
+      "amount": 211.69,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendsq9aiudmtw",
+      "date": "2025-07-17",
+      "description": "Sams",
+      "amount": 50.02,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuenda87ebkdhaq",
+      "date": "2025-07-17",
+      "description": "Trader J",
+      "amount": 223.64,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuenddqcme2o9q",
+      "date": "2025-07-18",
+      "description": "Trader J",
+      "amount": 151.01,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendrf03i0hff3",
+      "date": "2025-07-18",
+      "description": "Costco",
+      "amount": 184.12,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendv787cwkhdyq",
+      "date": "2025-07-21",
+      "description": "Costco",
+      "amount": 442.33,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendtkep6xlvtf",
+      "date": "2025-07-21",
+      "description": "Trader J",
+      "amount": 209.28,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend58nolqi3wus",
+      "date": "2025-07-21",
+      "description": "Sams",
+      "amount": 22.64,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuenda8g8xuum9cr",
+      "date": "2025-07-21",
+      "description": "Trader J",
+      "amount": 189.8,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendvaoj653wa8",
+      "date": "2025-07-21",
+      "description": "Trader J",
+      "amount": 155.73,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend0sze1wgisu2",
+      "date": "2025-07-22",
+      "description": "Costco",
+      "amount": 50,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendx5m771lbz2l",
+      "date": "2025-07-22",
+      "description": "Trader J",
+      "amount": 56.81,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendpo2hlktoukh",
+      "date": "2025-07-22",
+      "description": "Trader J",
+      "amount": 38.87,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendxo4jvdr16z",
+      "date": "2025-07-22",
+      "description": "Costco",
+      "amount": 94.48,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend54uvsvpr965",
+      "date": "2025-07-22",
+      "description": "Trader J",
+      "amount": 250.18,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendnjhl3lp64to",
+      "date": "2025-07-23",
+      "description": "Costco",
+      "amount": 190.22,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendk7uix2j2a4",
+      "date": "2025-07-23",
+      "description": "Sams",
+      "amount": 358.76,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuenddd2ki4gefi",
+      "date": "2025-07-23",
+      "description": "Trader J",
+      "amount": 259.55,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend5jys6ftumc8",
+      "date": "2025-07-23",
+      "description": "Trader J",
+      "amount": 174.79,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend87aex2r2uml",
+      "date": "2025-07-24",
+      "description": "Trader J",
+      "amount": 248.62,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend2ruyy7vyuun",
+      "date": "2025-07-24",
+      "description": "Trader J",
+      "amount": 199.17,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendo7ajq8bwjjk",
+      "date": "2025-07-24",
+      "description": "Costco",
+      "amount": 691.75,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendwkr43wnlpsh",
+      "date": "2025-07-25",
+      "description": "Costco",
+      "amount": 385.49,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendtdlbqejfecr",
+      "date": "2025-07-25",
+      "description": "Trader J",
+      "amount": 188.82,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendvkkmjhhbzna",
+      "date": "2025-07-25",
+      "description": "Other",
+      "amount": 90.96,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendm2uwb05w51",
+      "date": "2025-07-25",
+      "description": "Other",
+      "amount": 12.99,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendzd4i0fsjwq9",
+      "date": "2025-07-25",
+      "description": "Costco",
+      "amount": 385.49,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendn9zs9a8uxb",
+      "date": "2025-07-25",
+      "description": "Trader J",
+      "amount": 84.87,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendz6ajgoq9q18",
+      "date": "2025-07-25",
+      "description": "Trader J",
+      "amount": 188.82,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendxtbshadvr2h",
+      "date": "2025-07-28",
+      "description": "Costco",
+      "amount": 50,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendrjhtid211tc",
+      "date": "2025-07-28",
+      "description": "Costco",
+      "amount": 752.18,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendcoo316tu7o",
+      "date": "2025-07-28",
+      "description": "Costco",
+      "amount": 83.93,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendza2o7wmlxy",
+      "date": "2025-07-28",
+      "description": "Costco",
+      "amount": 221.91,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendmaxt2o7rdg",
+      "date": "2025-07-28",
+      "description": "Costco",
+      "amount": 155.87,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend3go23468lu5",
+      "date": "2025-07-28",
+      "description": "Costco",
+      "amount": 350.35,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend3xnkc0twta4",
+      "date": "2025-07-28",
+      "description": "Costco",
+      "amount": 50,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendambxmcqpe39",
+      "date": "2025-07-28",
+      "description": "Walmart",
+      "amount": 36.52,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendyi79bj30v2e",
+      "date": "2025-07-28",
+      "description": "Costco",
+      "amount": 83.93,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend2kly3ozhw89",
+      "date": "2025-07-28",
+      "description": "Costco",
+      "amount": 155.87,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendvbnccq05kw",
+      "date": "2025-07-28",
+      "description": "Costco",
+      "amount": 350.35,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendk0ehvufv74",
+      "date": "2025-07-28",
+      "description": "Costco",
+      "amount": 221.91,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendvoycf7wg2j",
+      "date": "2025-07-28",
+      "description": "Trader J",
+      "amount": 112.19,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendb57p9gi31b4",
+      "date": "2025-07-28",
+      "description": "Trader J",
+      "amount": 381.09,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendaptur52zto",
+      "date": "2025-07-28",
+      "description": "Trader J",
+      "amount": 227.35,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendro9zm9krx2l",
+      "date": "2025-07-28",
+      "description": "Trader J",
+      "amount": 266.92,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendj79dmewzmfl",
+      "date": "2025-07-28",
+      "description": "Trader J",
+      "amount": 289.03,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend1srb0laqb77",
+      "date": "2025-07-30",
+      "description": "Costco",
+      "amount": 95.92,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend9401wqfmvsr",
+      "date": "2025-07-30",
+      "description": "Costco",
+      "amount": 352.16,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendvlha1x4mm7s",
+      "date": "2025-07-30",
+      "description": "Costco",
+      "amount": 95.92,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend5accix6mqqu",
+      "date": "2025-07-30",
+      "description": "Trader J",
+      "amount": 51.93,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendxqchcoazvd",
+      "date": "2025-07-30",
+      "description": "Trader J",
+      "amount": 269.22,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendjrn4oawdjxj",
+      "date": "2025-07-30",
+      "description": "Trader J",
+      "amount": 7.98,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendy4120bamcx",
+      "date": "2025-07-30",
+      "description": "Trader J",
+      "amount": 101.88,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendd7moujr5ork",
+      "date": "2025-07-31",
+      "description": "Costco",
+      "amount": 268.04,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuende4qk1i53mn",
+      "date": "2025-07-31",
+      "description": "Trader J",
+      "amount": 4.49,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendffw639y96ht",
+      "date": "2025-07-31",
+      "description": "Costco",
+      "amount": 71.94,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendzuiqzq5srrm",
+      "date": "2025-07-31",
+      "description": "Trader J",
+      "amount": 282.27,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendhy0fayfo7cp",
+      "date": "2025-07-31",
+      "description": "Costco",
+      "amount": 50,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend1fx7zmq5zd2",
+      "date": "2025-07-31",
+      "description": "Trader J",
+      "amount": 69.31,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend8drzs11q6rh",
+      "date": "2025-08-01",
+      "description": "Costco",
+      "amount": 248.92,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendtv51hndaoxm",
+      "date": "2025-08-01",
+      "description": "Costco",
+      "amount": 107.91,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendx42jy8z1y4b",
+      "date": "2025-08-01",
+      "description": "Costco",
+      "amount": 190.48,
+      "direction": "income",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend11on2kyin7",
+      "date": "2025-08-01",
+      "description": "Trader J",
+      "amount": 248.03,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend0zmp3wvgmom",
+      "date": "2025-08-04",
+      "description": "Sams",
+      "amount": 213.12,
+      "direction": "income",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend0ry196bzzsl",
+      "date": "2025-08-04",
+      "description": "Sams",
+      "amount": 14.49,
+      "direction": "income",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend2ii099pg3as",
+      "date": "2025-08-04",
+      "description": "Sams",
+      "amount": 419.72,
+      "direction": "income",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendvv8nx6gstv",
+      "date": "2025-08-04",
+      "description": "Sams",
+      "amount": 78.27,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend45xu4pwsrp",
+      "date": "2025-08-04",
+      "description": "Costco",
+      "amount": 470.41,
+      "direction": "income",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendghw093sl6uk",
+      "date": "2025-08-04",
+      "description": "Costco",
+      "amount": 81.45,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendvy8cfrfeujo",
+      "date": "2025-08-06",
+      "description": "Costco",
+      "amount": 299.75,
+      "direction": "income",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendkh024ftskv",
+      "date": "2025-08-06",
+      "description": "Trader J",
+      "amount": 78.87,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend6h9d9goqerw",
+      "date": "2025-08-06",
+      "description": "Costco",
+      "amount": 9.99,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendlabg55mkzc",
+      "date": "2025-08-06",
+      "description": "Costco",
+      "amount": 50.06,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend9zuhrgfd8o",
+      "date": "2025-08-06",
+      "description": "Costco",
+      "amount": 299.75,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendcvvfzgmf3z5",
+      "date": "2025-08-07",
+      "description": "Costco",
+      "amount": 246.44,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuenddmyup1v8czg",
+      "date": "2025-08-07",
+      "description": "HomeDepot",
+      "amount": 20.49,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendgzwj3gsdo7f",
+      "date": "2025-08-11",
+      "description": "Costco",
+      "amount": 692.37,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendkdxvptbbhv",
+      "date": "2025-08-11",
+      "description": "Costco",
+      "amount": 8.99,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendv8cpjl4ii3q",
+      "date": "2025-08-11",
+      "description": "Costco",
+      "amount": 105,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend4hzvmspjgvn",
+      "date": "2025-08-11",
+      "description": "Trader J",
+      "amount": 22.29,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuenddgfoxutwea",
+      "date": "2025-08-11",
+      "description": "Costco",
+      "amount": 199.8,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendntvtnrysi",
+      "date": "2025-08-11",
+      "description": "HomeDepot",
+      "amount": 54.23,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendjkfvqvojco",
+      "date": "2025-08-12",
+      "description": "Costco",
+      "amount": 887.64,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendswur97m1ep",
+      "date": "2025-08-12",
+      "description": "HomeDepot",
+      "amount": 90.37,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend1tc3uk2yi57",
+      "date": "2025-08-13",
+      "description": "Costco",
+      "amount": 926.55,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend0q35z8d9sc4j",
+      "date": "2025-08-13",
+      "description": "Trader J",
+      "amount": 142.82,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendt8jrcxcvkjs",
+      "date": "2025-08-14",
+      "description": "Costco",
+      "amount": 50.05,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendqxgxhhwafnd",
+      "date": "2025-08-14",
+      "description": "Costco",
+      "amount": 72.54,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendhi6w9bfrmpr",
+      "date": "2025-08-14",
+      "description": "Sams",
+      "amount": 119.92,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend2yljch16cll",
+      "date": "2025-08-14",
+      "description": "Sams",
+      "amount": 825.28,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendalar7uyn66",
+      "date": "2025-08-14",
+      "description": "HomeDepot",
+      "amount": 40.97,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendy349uynxuf",
+      "date": "2025-08-15",
+      "description": "Costco",
+      "amount": 262.2,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend53lwhf1l8xu",
+      "date": "2025-08-15",
+      "description": "Trader J",
+      "amount": 46.59,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendtor6k016wn",
+      "date": "2025-08-15",
+      "description": "Costco",
+      "amount": 71.96,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendo2j28gtonns",
+      "date": "2025-08-15",
+      "description": "Costco",
+      "amount": 71.96,
+      "direction": "income",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend2e0i9v4y5wn",
+      "date": "2025-08-15",
+      "description": "HomeDepot",
+      "amount": 3.86,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendbtpawfze57",
+      "date": "2025-08-18",
+      "description": "Costco",
+      "amount": 283.5,
+      "direction": "income",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendw3v71c2meu",
+      "date": "2025-08-18",
+      "description": "Costco",
+      "amount": 335.24,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendu53fykqkkmm",
+      "date": "2025-08-18",
+      "description": "Costco",
+      "amount": 26.97,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend4hev66flsab",
+      "date": "2025-08-18",
+      "description": "Trader J",
+      "amount": 235.18,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendy2r9axwnvfm",
+      "date": "2025-08-18",
+      "description": "Sams",
+      "amount": 39.76,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend46vwtiv65v",
+      "date": "2025-08-18",
+      "description": "HomeDepot",
+      "amount": 60.26,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend6y5fuvhpzjv",
+      "date": "2025-08-18",
+      "description": "Sams",
+      "amount": 23.96,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendrtb6kcqs6s",
+      "date": "2025-08-20",
+      "description": "Costco",
+      "amount": 50,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendhtya5c0sfpr",
+      "date": "2025-08-20",
+      "description": "Costco",
+      "amount": 41.49,
+      "direction": "income",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend3anid5v1dh6",
+      "date": "2025-08-20",
+      "description": "Costco",
+      "amount": 247.35,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendldayij2w0z",
+      "date": "2025-08-20",
+      "description": "Costco",
+      "amount": 179.55,
+      "direction": "income",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendadydvj28zfg",
+      "date": "2025-08-20",
+      "description": "Sams",
+      "amount": 59.96,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendtuuq4bejyti",
+      "date": "2025-08-20",
+      "description": "Walmart",
+      "amount": 53.1,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendqlhq1ap8y48",
+      "date": "2025-08-20",
+      "description": "Sams",
+      "amount": 539.64,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendslfvoyuzm2",
+      "date": "2025-08-22",
+      "description": "Costco",
+      "amount": 101.53,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend68vrafqqkgf",
+      "date": "2025-08-22",
+      "description": "Costco",
+      "amount": 8.99,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuend344ty6j5mz3",
+      "date": "2025-08-22",
+      "description": "Sams",
+      "amount": 372.6,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendgtt91ldmcgu",
+      "date": "2025-08-22",
+      "description": "Sams",
+      "amount": 109.94,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    },
+    {
+      "id": "mlvjuendof1shgl0yhi",
+      "date": "2025-08-22",
+      "description": "Sams",
+      "amount": 8026.6,
+      "direction": "expense",
+      "category": "",
+      "source": "ex2",
+      "notes": ""
+    }
+  ],
+  "categories": [
+    {
+      "id": "mlw8nrbkqcp52laehy",
+      "name": "Amazon Payout",
+      "type": "income",
+      "color": "hsl(142, 70%, 45%)"
+    },
+    {
+      "id": "mlw8nrbk8vl4qf69z47",
+      "name": "Refunds",
+      "type": "expense",
+      "color": "hsl(40, 65%, 50%)"
+    },
+    {
+      "id": "mlw8nrbkmgovr960k4m",
+      "name": "Veeqo",
+      "type": "expense",
+      "color": "hsl(0, 72%, 51%)"
+    }
+  ]
+}
